@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nikhil - README card preview</title>
+<style>
+  :root { color-scheme: light; --page: #e9e5e0; --panel: #ffffff; --ink: #1E0B0C; --muted: #7A5E5A; --line: #d9d2cc; --accent: #E1141A; }
+  body.dark { color-scheme: dark; --page: #0b0708; --panel: #140A0B; --ink: #FBF3EC; --muted: #A98F8B; --line: #2E1A1C; --accent: #FF5A5E; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--page); color: var(--ink); font: 14px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  header.bar { position: sticky; top: 0; z-index: 10; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; padding: 12px 20px; background: color-mix(in srgb, var(--page) 88%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  header.bar h1 { margin: 0; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; }
+  header.bar .dot { width: 9px; height: 9px; border-radius: 2px; background: var(--accent); display: inline-block; margin-right: 8px; }
+  header.bar .meta { color: var(--muted); font-size: 12px; }
+  .spacer { flex: 1; }
+  .modes { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  .modes button { appearance: none; border: 0; background: transparent; color: var(--ink); font: inherit; font-size: 12px; padding: 6px 11px; cursor: pointer; }
+  .modes button + button { border-left: 1px solid var(--line); }
+  .modes button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+  main { padding: 22px 20px 60px; overflow-x: auto; }
+  .boards { display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start; justify-content: center; width: max-content; min-width: 100%; }
+  .boards.single { width: auto; }
+  .board { flex: 0 0 auto; }
+  .board-label { display: flex; align-items: center; gap: 8px; margin: 0 0 8px 2px; color: var(--muted); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; }
+  .board-label i { width: 8px; height: 8px; border-radius: 2px; display: inline-block; background: var(--accent); }
+  .board-label span { margin-left: auto; letter-spacing: 0.02em; text-transform: none; }
+  .gh { width: 888px; padding: 0; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; box-shadow: 0 12px 34px rgba(0,0,0,0.10); }
+  .gh.light { background: #ffffff; }
+  .gh.dark { background: #0d1117; }
+  .readme { width: 888px; padding: 0; }
+  .readme p { margin: 0; padding: 0 0 16px; text-align: center; line-height: 0; font-size: 0; }
+  .readme p:first-child { padding-top: 0; }
+  .readme img { display: inline-block; height: auto; vertical-align: middle; border: 0; }
+  .readme p img[width="100%"] { width: 100%; }
+  .readme p img[width="49%"] { width: 49%; }
+  .readme p img[width="23%"] { width: 23%; }
+  .readme a { text-decoration: none; }
+  .hidden { display: none !important; }
+  footer.note { max-width: 960px; margin: 0 auto; padding: 0 20px 40px; color: var(--muted); font-size: 12px; text-align: center; }
+  @media (max-width: 960px) { .gh, .readme { width: 888px; } }
+</style>
+</head>
+<body>
+<header class="bar">
+  <h1><span class="dot"></span>README card preview</h1>
+  <span class="meta">GitHub README width: 888px &middot; sample data</span>
+  <span class="spacer"></span>
+  <div class="modes" role="group" aria-label="Preview layout">
+    <button type="button" data-mode="split" aria-pressed="true">Light + dark</button>
+    <button type="button" data-mode="light" aria-pressed="false">Light only</button>
+    <button type="button" data-mode="dark" aria-pressed="false">Dark only</button>
+  </div>
+  <a href="../README.md" style="color: var(--accent); font-size: 12px;">README.md</a>
+</header>
+<main>
+  <div class="boards" id="boards"></div>
+</main>
+<footer class="note">Each board is 888px wide, the README content width. Cards loop every 12-13 seconds. With <code>prefers-reduced-motion: reduce</code> they show their finished state and do not move. The SVGs use only inline CSS and embedded, subset JetBrains Mono; no scripts or outside files.</footer>
+<script>
+const preview = {"rows":[{"type":"full","items":[{"id":"header","light":"../profile/cards/header-light.svg","dark":"../profile/cards/header-dark.svg","alt":"NIKHIL: First-year Computer Science Engineering student, full-stack developer and hardware enthusiast building web applications, AI-powered tools and ESP32-based projects. Based in Thiruvananthapuram, Kerala, India. Portrait redrawn as a 40 by 40 square grid, name in a 5 by 7 pixel font on a contribution graph.","href":null,"w":1280,"h":420}]},{"type":"full","items":[{"id":"about","light":"../profile/cards/about-light.svg","dark":"../profile/cards/about-dark.svg","alt":"Git log graph with 4 commits, newest first: 2026: Building experimental developer tools, AI projects and exploring cybersecurity. 2026: Learning C programming, Node.js, backend development, embedded systems and AI integration. 2026: Shipped Attendly, a smart attendance and payroll management system, and ClimaNeer, an AI-powered smart irrigation system. 2024: Started programming in 2024.","href":null,"w":1280,"h":408}]},{"type":"full","items":[{"id":"stack","light":"../profile/cards/stack-light.svg","dark":"../profile/cards/stack-dark.svg","alt":"Tech stack: C, C++, JavaScript, TypeScript, Python, React, Node.js, FastAPI, MySQL, Firebase, ESP32, Socket.IO, Capacitor, Three.js, Git, Linux. Shown as sixteen square tiles with logos that flip in one by one.","href":null,"w":1280,"h":412}]},{"type":"pair","items":[{"id":"stats","light":"../profile/cards/stats-light.svg","dark":"../profile/cards/stats-dark.svg","alt":"GitHub stats (sample data): 186 commits, 14 pull requests, 9 issues, 7 stars, 12 repositories. Values are shown as towers of stacked square blocks on a log scale.","href":null,"w":630,"h":560},{"id":"languages","light":"../profile/cards/languages-light.svg","dark":"../profile/cards/languages-dark.svg","alt":"Language share (sample data): JavaScript 40%, C++ 20%, Python 16%, C 11%, TypeScript 8%, HTML 5%. A 10 by 10 grid of squares fills one square at a time.","href":null,"w":630,"h":560}]},{"type":"full","items":[{"id":"streak","light":"../profile/cards/streak-light.svg","dark":"../profile/cards/streak-dark.svg","alt":"Contribution graph for 2026 (sample data): 793 total contributions. Current streak: 11 days (17 - 27 Dec 2026). Longest streak: 42 days (02 Jul - 12 Aug 2026). The longest streak squares light up one day at a time.","href":null,"w":1280,"h":420}]},{"type":"full","items":[{"id":"projects-heading","light":"../profile/cards/projects-heading-light.svg","dark":"../profile/cards/projects-heading-dark.svg","alt":"Projects: Attendly, ClimaNeer, ASTRA, Luna.","href":null,"w":1280,"h":172}]},{"type":"pair","items":[{"id":"project-attendly","light":"../profile/cards/project-attendly-light.svg","dark":"../profile/cards/project-attendly-dark.svg","alt":"Attendly: A smart attendance and payroll management platform featuring GPS geofencing, biometric authentication, real-time communication, leave management and salary calculations. Main language: JavaScript. Tags: React, Capacitor, MySQL.","href":"https://github.com/Nikhildath/attendance","w":630,"h":270},{"id":"project-climaneer","light":"../profile/cards/project-climaneer-light.svg","dark":"../profile/cards/project-climaneer-dark.svg","alt":"ClimaNeer: An AI-powered smart irrigation system using ESP32 sensors, real-time monitoring, automated pump control and Firebase integration. Main language: JavaScript. Tags: ESP32, IoT, AI.","href":"https://github.com/Nikhildath/climaneer","w":630,"h":270}]},{"type":"pair","items":[{"id":"project-astra","light":"../profile/cards/project-astra-light.svg","dark":"../profile/cards/project-astra-dark.svg","alt":"ASTRA: An interactive 3D astronaut safety dashboard and experimental web experience with cinematic animations. Main language: JavaScript. Tags: Three.js, GLTF, GSAP.","href":"https://github.com/Nikhildath/ASTRA-Astronaut-Safety-Tracking-Real-time-Analytics","w":630,"h":270},{"id":"project-luna","light":"../profile/cards/project-luna-light.svg","dark":"../profile/cards/project-luna-dark.svg","alt":"Luna: An ESP32-S3-based voice assistant featuring OLED animations, wake-word detection, Gemini API integration and audio interaction. Main language: C++. Tags: ESP32-S3, Gemini API, Embedded Systems.","href":"https://github.com/Nikhildath/LUNA-DESK_BUDDY","w":630,"h":270}]},{"type":"links","items":[{"id":"link-instagram","light":"../profile/cards/link-instagram-light.svg","dark":"../profile/cards/link-instagram-dark.svg","alt":"Instagram profile link button.","href":"https://www.instagram.com/nikhil_dath_gu1","w":630,"h":128},{"id":"link-github","light":"../profile/cards/link-github-light.svg","dark":"../profile/cards/link-github-dark.svg","alt":"GitHub profile link button.","href":"https://github.com/Nikhildath","w":630,"h":128},{"id":"link-linkedin","light":"../profile/cards/link-linkedin-light.svg","dark":"../profile/cards/link-linkedin-dark.svg","alt":"LinkedIn profile link button.","href":"https://www.linkedin.com/in/nikhil-dath-129441440/","w":630,"h":128},{"id":"link-email","light":"../profile/cards/link-email-light.svg","dark":"../profile/cards/link-email-dark.svg","alt":"Email profile link button.","href":"mailto:nikhilandnirmaldath@gmail.com","w":630,"h":128}]},{"type":"full","items":[{"id":"footer","light":"../profile/cards/footer-light.svg","dark":"../profile/cards/footer-dark.svg","alt":"Terminal footer: git push origin main, a bar of square blocks fills from left to right, then the message Everything up-to-date appears.","href":null,"w":1280,"h":184}]}],"readmeWidth":888,"isSample":true};
+const boards = document.getElementById('boards');
+const themeNames = ['light', 'dark'];
+let mode = 'split';
+
+function buildRow(row, theme) {
+  const p = document.createElement('p');
+  for (const item of row.items) {
+    let node;
+    if (item.href) {
+      node = document.createElement('a');
+      node.href = item.href;
+      if (!item.href.startsWith('mailto:')) { node.target = '_blank'; node.rel = 'noopener'; }
+    } else {
+      node = document.createElement('span');
+    }
+    const img = document.createElement('img');
+    img.src = item[theme];
+    img.alt = item.alt;
+    if (row.type === 'full') img.setAttribute('width', '100%');
+    else if (row.type === 'pair') img.setAttribute('width', '49%');
+    else img.setAttribute('width', '23%');
+    img.loading = 'eager';
+    node.appendChild(img);
+    p.appendChild(node);
+    if (row.type !== 'links') p.appendChild(document.createTextNode(' '));
+  }
+  return p;
+}
+
+function render() {
+  boards.innerHTML = '';
+  boards.classList.toggle('single', mode !== 'split');
+  const themes = mode === 'split' ? themeNames : [mode];
+  for (const theme of themes) {
+    const board = document.createElement('section');
+    board.className = 'board';
+    const label = document.createElement('div');
+    label.className = 'board-label';
+    label.innerHTML = '<i></i>' + (theme === 'light' ? 'Light' : 'Dark') + '<span>' + preview.readmeWidth + ' px &middot; README width</span>';
+    const gh = document.createElement('div');
+    gh.className = 'gh ' + theme;
+    const readme = document.createElement('div');
+    readme.className = 'readme';
+    for (const row of preview.rows) readme.appendChild(buildRow(row, theme));
+    gh.appendChild(readme);
+    board.appendChild(label);
+    board.appendChild(gh);
+    boards.appendChild(board);
+  }
+  for (const button of document.querySelectorAll('.modes button')) {
+    button.setAttribute('aria-pressed', String(button.dataset.mode === mode));
+  }
+}
+
+for (const button of document.querySelectorAll('.modes button')) {
+  button.addEventListener('click', () => { mode = button.dataset.mode; render(); });
+}
+render();
+</script>
+</body>
+</html>

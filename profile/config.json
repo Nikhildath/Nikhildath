@@ -1,0 +1,80 @@
+{
+  "username": "Nikhildath",
+  "name": "NIKHIL",
+  "role": "First-year Computer Science Engineering student, full-stack developer and hardware enthusiast building web applications, AI-powered tools and ESP32-based projects.",
+  "location": "Thiruvananthapuram, Kerala, India",
+  "photo": "photo.jpg",
+  "photoCrop": { "x": 40, "y": 0, "size": 380 },
+  "about": [
+    {
+      "message": "Building experimental developer tools, AI projects and exploring cybersecurity.",
+      "date": "2026"
+    },
+    {
+      "message": "Learning C programming, Node.js, backend development, embedded systems and AI integration.",
+      "date": "2026"
+    },
+    {
+      "message": "Shipped Attendly, a smart attendance and payroll management system, and ClimaNeer, an AI-powered smart irrigation system.",
+      "date": "2026"
+    },
+    {
+      "message": "Started programming in 2024.",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "C", "icon": "siC" },
+    { "name": "C++", "icon": "siCplusplus" },
+    { "name": "JavaScript", "icon": "siJavascript" },
+    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "React", "icon": "siReact" },
+    { "name": "Node.js", "icon": "siNodedotjs" },
+    { "name": "FastAPI", "icon": "siFastapi" },
+    { "name": "MySQL", "icon": "siMysql" },
+    { "name": "Firebase", "icon": "siFirebase" },
+    { "name": "ESP32", "icon": "siEspressif" },
+    { "name": "Socket.IO", "icon": "siSocketdotio" },
+    { "name": "Capacitor", "icon": "siCapacitor" },
+    { "name": "Three.js", "icon": "siThreedotjs" },
+    { "name": "Git", "icon": "siGit" },
+    { "name": "Linux", "icon": "siLinux" }
+  ],
+  "projects": [
+    {
+      "name": "Attendly",
+      "url": "https://github.com/Nikhildath/attendance",
+      "description": "A smart attendance and payroll management platform featuring GPS geofencing, biometric authentication, real-time communication, leave management and salary calculations.",
+      "language": "JavaScript",
+      "tags": ["React", "Capacitor", "MySQL"]
+    },
+    {
+      "name": "ClimaNeer",
+      "url": "https://github.com/Nikhildath/climaneer",
+      "description": "An AI-powered smart irrigation system using ESP32 sensors, real-time monitoring, automated pump control and Firebase integration.",
+      "language": "JavaScript",
+      "tags": ["ESP32", "IoT", "AI"]
+    },
+    {
+      "name": "ASTRA",
+      "url": "https://github.com/Nikhildath/ASTRA-Astronaut-Safety-Tracking-Real-time-Analytics",
+      "description": "An interactive 3D astronaut safety dashboard and experimental web experience with cinematic animations.",
+      "language": "JavaScript",
+      "tags": ["Three.js", "GLTF", "GSAP"]
+    },
+    {
+      "name": "Luna",
+      "url": "https://github.com/Nikhildath/LUNA-DESK_BUDDY",
+      "description": "An ESP32-S3-based voice assistant featuring OLED animations, wake-word detection, Gemini API integration and audio interaction.",
+      "language": "C++",
+      "tags": ["ESP32-S3", "Gemini API", "Embedded Systems"]
+    }
+  ],
+  "links": [
+    { "name": "Instagram", "label": "Instagram", "url": "https://www.instagram.com/nikhil_dath_gu1", "icon": "siInstagram" },
+    { "name": "GitHub", "label": "GitHub", "url": "https://github.com/Nikhildath", "icon": "siGithub" },
+    { "name": "LinkedIn", "label": "LinkedIn", "url": "https://www.linkedin.com/in/nikhil-dath-129441440/", "icon": "fallback:linkedin" },
+    { "name": "Email", "label": "Email", "url": "mailto:nikhilandnirmaldath@gmail.com", "icon": "siGmail" }
+  ]
+}
