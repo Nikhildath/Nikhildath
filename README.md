@@ -13,11 +13,11 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 142 commits, 1 pull requests, 0 issues, 2 stars, 28 repositories. Values are shown as towers of stacked square blocks on a log scale."></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Language share: TypeScript 44%, JavaScript 33%, HTML 14%, CSS 4%, Python 3%, Other 2%. A 10 by 10 grid of squares fills one square at a time."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 146 commits, 1 pull requests, 0 issues, 3 stars, 29 repositories. Values are shown as towers of stacked square blocks on a log scale."></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Language share: TypeScript 34%, HTML 27%, JavaScript 25%, Rust 6%, CSS 4%, Other 4%. A 10 by 10 grid of squares fills one square at a time."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution graph for last 12 months: 156 total contributions. Current streak: 0 days. Longest streak: 6 days (30 Apr - 05 May 2026). The longest streak squares light up one day at a time."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution graph for last 12 months: 161 total contributions. Current streak: 1 day (02 Jan 2027). Longest streak: 6 days (30 Apr - 05 May 2026). The longest streak squares light up one day at a time."></picture>
 </p>
 
 <p align="center">
